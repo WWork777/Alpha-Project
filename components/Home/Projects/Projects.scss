@@ -1,0 +1,183 @@
+@import '/public/const.scss';
+
+$gap: 40px;
+.projects{
+    margin-top: 100px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: $gap;
+    .card-project-title{
+        border-radius: 0 !important;
+    }
+    .card-project{
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-width: calc(50% - $gap / 2);
+        overflow: hidden;
+        border-radius: 20px;
+        height: 40vh;
+        min-height: 343px;
+        .top-title{
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-bottom: 10px;
+            color: hsla(0, 0%, 0%, 0.7);
+        }
+        h2{
+            font-size: clamp(1.375rem, 1.1731rem + 0.8974vw, 2.25rem) !important;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+        .text-title{
+            font-size: clamp(0.875rem, 0.7885rem + 0.3846vw, 1.25rem) !important;
+            font-weight: 450;
+            margin-bottom: 0;
+            color: hsla(0, 0%, 0%, 0.7);
+            span{
+                font-weight: 550;
+                color: $blue;
+            }
+        }
+        .presentation{
+            background-color: $blue;
+            padding: 17px 40px;
+            border-radius: 15px;
+            width: fit-content;
+            font-size: clamp(1rem, 0.9712rem + 0.1282vw, 1.125rem) !important;
+            color: white;
+            font-weight: 450;
+            margin-top: 40px;
+            transition: .3s ease;
+        }
+        .presentation:hover{
+            background-color: $blue-hover;
+        }
+        img{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            z-index: 0;  
+            transition: .4s ease;  
+        }
+        .card-fon{
+            position: relative;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: start;
+            align-items: end;
+            padding: 30px 40px;
+            background: -webkit-linear-gradient(180deg, #00000000,hsla(0, 0%, 0%, 0.65));
+            background: linear-gradient(180deg, #00000000,hsla(0, 0%, 0%, 0.65));   
+            color: white;
+            opacity: 0.3;
+            transition: .4s ease;  
+            border-radius: 20px;
+            p{
+                margin-bottom: 0;
+                font-size: clamp(0.875rem, 0.7308rem + 0.641vw, 1.5rem) !important;
+                font-weight: 550;
+                transform: translateX(-200%);
+                opacity: 0;  
+                transition: .4s ease;  
+            }                                  
+        }
+    }
+    .card-project:nth-child(4),:nth-child(5),:nth-child(6),:nth-child(7) {
+            min-width: 18%;
+        }
+    .card-project:hover{
+        img{
+            scale: 1.03;
+        }
+        .card-fon{
+            opacity: 1;
+            p{
+                opacity: 1;
+                transform: translateX(0);
+            }            
+        }
+    }
+}
+@media(max-width:1440px){
+    .projects{
+        .card-project{
+            .card-fon{
+                padding: 20px;
+            }
+        }
+    }
+}
+@media(max-width:1350px){
+    .projects{
+        gap: 20px;
+        .card-project{
+            min-width: calc(50% - 10px);
+            .card-fon{
+                padding: 20px;
+            }
+        }
+        .card-project:nth-child(4),:nth-child(5),:nth-child(6),:nth-child(7) {
+            min-width: 18%;
+        }
+    }
+}
+@media(max-width:700px){
+    .projects{
+        gap: 20px;
+        gap: 2vw;
+        .card-project-title{
+            min-width: 100% !important;
+            height: fit-content !important;
+            margin-bottom: 20px;
+            
+        }
+        .card-project{
+            min-width: 100%;
+            min-height: 150px;
+            height: 20vh;
+            border-radius: 15px;
+            .top-title{
+                font-size: 12px;
+                svg{
+                    width: 12px;
+                    height: auto;
+                }
+            }
+            h2{
+                font-size: 22px;
+                margin-bottom: 10px;
+            }
+            .text-title{
+                font-size: 14px;
+            }
+            .presentation{
+                font-size: 16px;
+                margin-top: 20px;
+                width: 100%;
+                text-align: center;
+                padding: 12px 40px;
+            }
+            .card-fon{
+                opacity: 1;
+                padding: 15px;
+                p{
+                    font-size: 14px;
+                    font-weight: 400;
+                    opacity: 1;
+                    transform: translateX(0);
+                }            
+            }
+        }
+        .card-project:nth-child(4),:nth-child(5),:nth-child(8),:nth-child(7) {
+            min-width: calc(50% - 10px);
+        }
+    }
+}

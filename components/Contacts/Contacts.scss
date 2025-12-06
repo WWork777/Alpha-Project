@@ -1,0 +1,93 @@
+@import '/public/const.scss';
+
+
+
+
+
+@keyframes content-back-side {
+    0%{
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.contacts{
+    width: 100%;
+    .contacts-card-container{
+        display: flex;
+        flex-direction: row;
+        gap: 60px;
+        padding: 100px 10%;
+        .ymap-contacts{
+            display: flex;
+            flex: 1;
+            width: 60%;
+            height: inherit;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 4px 4px 40px rgba(0, 0, 0, 0.1);
+            animation: content-back-side 1.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .contacts-card{
+            display: flex;
+            flex-direction: column;
+            padding: 40px 60px 40px 40px;
+            border-radius: 25px;
+            gap: 30px;
+            //background-color: #F4F7F9;
+            box-shadow: 4px 4px 40px rgba(0, 0, 0, 0.1);
+            animation: content-back-side 1.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+            p{
+                font-size: clamp(1.5rem, 1.4423rem + 0.2564vw, 1.75rem) !important;
+                font-weight: 500;
+                color: $blue;
+                text-wrap: nowrap;
+                margin-bottom: 0;
+            }
+            .contacts-card-title{
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+                font-size: clamp(1rem, 0.9712rem + 0.1282vw, 1.125rem);
+                a{
+                    font-weight: 600;
+                    width: fit-content;
+                    transition: .3s ease;
+                }
+                a:hover{
+                    color: $blue;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 1600px) {
+    .contacts{
+        .contacts-card-container{
+            padding: 70px 5%;
+        }
+    }
+}
+@media (max-width: 992px) {
+    .contacts{
+        .contacts-card-container{
+            flex-direction: column;
+            padding: 50px 3%;
+            .ymap-contacts{
+                height: 30vh;
+                width: 100%;
+            }
+            .contacts-card{
+                padding: 20px;
+                p{
+                    font-size: 24px;
+                }
+            }
+        }
+    }
+}
