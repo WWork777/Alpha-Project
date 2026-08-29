@@ -1,6 +1,4 @@
-import Image from "next/image";
 import "./hero.scss";
-import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -15,13 +13,9 @@ export default function Hero() {
               <p>Инженерная мысль, воплощенная в&nbsp;металле</p>
               <h1>Проектирование каркасов любой сложности</h1>
             </div>
-            <button
-              type="button"
-              data-bs-toggle="modal"
-              data-bs-target="#exampleModal"
-            >
-              <Link href="tel:+7 (3842) 49-23-57">Связаться с нами</Link>
-            </button>
+            <a href="tel:+73822492357" className="hero-phone-link">
+              Связаться с нами
+            </a>
           </div>
         </div>
       </div>

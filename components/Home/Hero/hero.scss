@@ -212,7 +212,8 @@
             opacity: 1;
             z-index: 2;
             }
-        button{
+        .hero-phone-link{
+            display: inline-flex;
             font-family: inherit;
             font-size: clamp(1.25rem, 1.1635rem + 0.3846vw, 1.625rem) !important;
             align-self: flex-start;
@@ -220,15 +221,17 @@
             border: 1px solid white;
             border-radius: 15px;
             padding: 15px 50px;
+            color: white;
             cursor: pointer;
             transition: .3s ease;
             animation: button 1s ease;
-            color: white;
             backdrop-filter: blur(10px);
+            text-decoration: none;
         }
-        button:hover{
+        .hero-phone-link:hover{
             background-color: $blue-opacity;
             border: 1px solid $blue;
+            color: white;
         }
     }
     .slogan{
@@ -513,7 +516,7 @@
         .hero-content{
             padding: 15vh 5% 10vh;
             gap: 0;
-            button{
+            .hero-phone-link{
                 align-self: center;
             }
         }
@@ -555,7 +558,7 @@
         .hero-content{
             padding: 12vh 3% 14vh;
             gap: 0;
-            button{
+            .hero-phone-link{
                 font-size: 20px;
                 width: 100%;
             }
